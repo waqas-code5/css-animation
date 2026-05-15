@@ -1,54 +1,35 @@
-* {
+*{
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
 }
-
-body {
+body{
   height: 100vh;
+  background: linear-gradient(red, yellow, blue);
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
-
-.container {
-   background-color: red;
-    height: 140px;
-    width: 160px;
-    animation-name: smitassigment;
-    animation-delay: 2s;
-    position: relative;
-    animation-iteration-count: infinite;
-    animation-duration: 5s;
+.container{
+  width: 400px;
+  height: 200px;
+  background-color: white;
+  border-radius: 15px;
+  padding: 60px 0px 0px 60px;
 }
-
-.logo {
-  margin: 6px;
-  padding: 20px;
-  text-align: center;
-  border-radius: 10px;
+h1{
+  font-style: italic;
+  font-size: 35px;
 }
-
-@keyframes smitassigment {
-  0% {
-    top: 0;
-    left: 0;
-    background-color: red;
-  }
-  25% {
-    top: 0;
-    left: 80%;
-    background-color: orangered;
-  }
-  50% {
-    top: 80%;
-    left: 80%;
-    background-color: navy;
-  }
-  75% {
-    top: 80%;
-    left: 0;
-    background-color: gray;
-  }
-  100% {
-    top: 0;
-    left: 0;
-    background-color: black;
-  }
+#city{
+  font-size: 18px;
+  border-radius: 5px;
+  padding: 5px;
+}
+button{
+  font-size: 16px;
+  border-radius: 6px;
+  padding: 8px;
+  background-color: aqua;
 }
